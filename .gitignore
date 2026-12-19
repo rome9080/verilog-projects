@@ -1,0 +1,6 @@
+# Simulation outputs
+*.vcd
+*_sim
+*.vvp
+*.out
+*.gtkw
