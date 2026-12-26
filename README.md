@@ -8,6 +8,7 @@ My KiCad boards are in [pcb-design-projects](https://github.com/rome9080/pcb-des
 |---|---------|------------------|--------|
 | 1 | [Counter and LED blinker](01-counter-blinker/) | Clocked logic, synchronous reset, module hierarchy, testbenches, reading waveforms | Done, simulated |
 | 2 | [4-bit ALU](02-alu-4bit/) | Combinational logic, case statements, parameters, self-checking testbench over all 2048 inputs | Done, simulated |
+| 3 | [Button chain](03-button-chain/) | Synchronizer, debouncer, edge detector, shift register, testbench with a bouncing button | Done, simulated |
 
 More projects will be added to this table as they are finished.
 

@@ -1,0 +1,7 @@
+03 button chain spec
+Inputs:  clk, rst, btn (asynchronous, noisy), din
+Output:  q[7:0]
+Chain:   synchronizer -> debouncer -> edge detector -> shift register
+Debounce: btn must stay the same for DEBOUNCE_CYCLES clocks (parameter)
+Edge detector: one-clock pulse on a clean 0 -> 1
+Shift register: 8 bits, on each pulse shift left and put din in bit 0
